@@ -723,3 +723,65 @@ body, p, button, input { font-family: Inter, "Segoe UI", Arial, sans-serif; }
   .inventory-control { min-width: 64px; }
   .inventory-control .inventory-control-input { width: 64px; }
 }
+
+
+/* DISTRICT 25 - stronger purple identity */
+:root {
+  --d25-purple: #a855f7;
+  --d25-purple-bright: #d8b4fe;
+  --d25-line: rgba(168, 85, 247, .62);
+}
+.inventory-wrapper {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(126, 34, 206, .22), transparent 62%),
+    radial-gradient(ellipse at 50% 100%, rgba(168, 85, 247, .13), transparent 55%);
+}
+.inventory-wrapper::before {
+  color: #f3e8ff;
+  text-shadow: 0 0 8px rgba(168,85,247,.95), 0 0 22px rgba(168,85,247,.65);
+}
+.inventory-grid-wrapper {
+  border: 1px solid rgba(168, 85, 247, .62);
+  box-shadow: 0 0 0 1px rgba(168,85,247,.12), 0 0 24px rgba(126,34,206,.22), 0 16px 45px rgba(0,0,0,.4), inset 0 1px rgba(255,255,255,.05);
+}
+.inventory-grid-header-wrapper {
+  border-bottom: 1px solid rgba(168,85,247,.42);
+}
+.inventory-grid-header-wrapper p {
+  color: #f3e8ff;
+  text-shadow: 0 0 10px rgba(168,85,247,.35);
+}
+.inventory-slot, .hotbar-item-slot, .item-notification-item-box {
+  border-color: rgba(168,85,247,.38);
+  box-shadow: inset 0 0 16px rgba(168,85,247,.07), 0 3px 9px rgba(0,0,0,.2);
+}
+.inventory-slot:hover, .hotbar-item-slot:hover {
+  border-color: #c084fc;
+  box-shadow: 0 0 0 1px rgba(192,132,252,.3), 0 0 20px rgba(168,85,247,.4);
+}
+.inventory-slot-number,
+.item-notification-action-box,
+.inventory-control .inventory-control-button,
+.useful-controls-button {
+  background: linear-gradient(135deg, #6b21a8, #9333ea 55%, #c084fc) !important;
+}
+.inventory-control .inventory-control-input {
+  border-color: rgba(168,85,247,.68);
+  box-shadow: inset 0 0 12px rgba(168,85,247,.08);
+}
+.inventory-control .inventory-control-button {
+  border-color: rgba(216,180,254,.75);
+  box-shadow: 0 0 14px rgba(147,51,234,.24);
+}
+.context-menu-list, .tooltip-wrapper, .useful-controls-dialog {
+  border-color: rgba(168,85,247,.65);
+  box-shadow: 0 0 18px rgba(126,34,206,.18), 0 18px 45px rgba(0,0,0,.5);
+}
+.tooltip-header-wrapper p,
+.item-slot-info-wrapper p {
+  color: #d8b4fe;
+}
+.weight-bar {
+  border: 1px solid rgba(168,85,247,.48);
+  box-shadow: 0 0 8px rgba(168,85,247,.14);
+}
